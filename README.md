@@ -1,6 +1,6 @@
 <p align="center">
   <a href="https://www.maralex.xyz" target="_blank">
-    <img src="https://cdn.maralexno.de/maralex/media/logo/logo-dark-github.svg" width="493" />
+    <img src="https://cdn.maralexno.de/maralex/media/banner/banner-728x90-leaderboard.png" width="493" />
   </a>
 </p>
 
