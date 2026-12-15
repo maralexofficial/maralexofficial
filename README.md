@@ -4,6 +4,8 @@
   </a>
 </p>
 
+[![Gesamtstatus](https://status.noxwatch.net/badge/maralex.svg)](https://status.noxwatch.net/maralex)
+
 # 👋 Hey, I'm Alexander!
 
 34 (+1) years young, based in beautiful Hesse, Germany – where apple wine flows and Handkäse is a way of life. 😄  
